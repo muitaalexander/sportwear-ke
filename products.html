@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Shop sports clothing at Sportswear.KE">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sportswear.KE | Products</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="images/hood1.jpg" alt="Sportswear.KE logo" class="logo">
+        <span>Sportswear.KE</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <a class="cart" href="#" aria-label="View cart">🛒 <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <header>
+      <h1>Products</h1>
+      <p>Quality gear for training, competition, and recovery.</p>
+    </header>
+
+    <section class="products-grid" aria-label="Product list">
+      <article class="product-card" data-id="jersey2" data-price="1500" data-name="Performance Shirt">
+        <img src="images/jersey 2.jpg" alt="Performance Shirt">
+        <div class="product-info">
+          <h2>Quality football Jerseys</h2>
+          <p>Moisture-wicking, breathable fabric.</p>
+          <p class="price">KSh 1500</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="fulloutfit" data-price="2000" data-name="Training outfits">
+        <img src="images/fulloutf.jpg" alt="full outfit">
+        <div class="product-info">
+          <h2>Full Training outfit</h2>
+          <p>Lightweight adverse kind of outfits you can think of.</p>
+          <p class="price">KSh 2000</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="cleats1" data-price="3500" data-name="football cleats">
+        <img src="images/cleats1.jpg" alt="football cleats">
+        <div class="product-info">
+          <h2>football cleats</h2>
+          <p>Cushioned midsole and durable outsole all sizes.</p>
+          <p class="price">KSh 3500</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="cleats1" data-price="1500" data-name="basketball jersey">
+        <img src="images/basketball1.jpg" alt="basketball">
+        <div class="product-info">
+          <h2>basketball jerseys</h2>
+          <p>All jerseys for all NBA teams are all available.</p>
+          <p class="price">KSh 1500</p>
+          <button class="btn add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small print">&copy; 2025 Sportswear.KE</div>
+  </footer>
+</body>
+</html>
